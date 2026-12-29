@@ -1,46 +1,63 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Rafaela Boldt — Desenvolvimento frontend e design de interfaces" width="100%" />
+  <a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/">
+    <img src="./assets/hero.png" alt="Rafaela Boldt — meu portfólio" width="100%" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/"><strong>Conheça meu portfólio ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/rafaela-boldt/">LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="mailto:rafaelaboldt.dev@gmail.com">E-mail</a>
+  <strong>Frontend · UI/UX · Backend</strong><br />
+  Técnica em Desenvolvimento de Sistemas e graduanda em ADS.<br />
+  Transformando ideias em interfaces e aplicações web.
 </p>
 
-### Sobre mim
+<p align="center">
+  <a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/"><img src="./assets/portfolio.svg" alt="Abrir portfólio" height="38" /></a>
+  <a href="https://www.linkedin.com/in/rafaela-boldt/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="38" /></a>
+  <a href="https://github.com/rafaelaboldt"><img src="./assets/github.svg" alt="GitHub" height="38" /></a>
+  <a href="mailto:rafaelaboldt.dev@gmail.com"><img src="./assets/email.svg" alt="E-mail" height="38" /></a>
+</p>
 
-Sou desenvolvedora com foco em **frontend e design UI/UX**. Gosto de pensar no caminho de quem usa uma interface e transformar esse fluxo em uma aplicação funcional.
+### Tecnologias
 
-Também desenvolvo APIs e trabalho com bancos de dados. Meus projetos passam por aplicações web, integração com inteligência artificial e estudos de qualidade de software.
+<p><strong>Linguagens</strong></p>
+<p>
+  <img src="./assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/python.svg" alt="Python" title="Python" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/java.svg" alt="Java" title="Java" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/php.svg" alt="PHP" title="PHP" width="36" height="36" />&nbsp;
+</p>
 
-Sou técnica em Desenvolvimento de Sistemas pelo **IFSul – CaVG** e curso **Análise e Desenvolvimento de Sistemas na UniSenac**, em Pelotas, RS.
+<p><strong>Frontend</strong></p>
+<p>
+  <img src="./assets/icons/react.svg" alt="React" title="React" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/nextjs.svg" alt="Next.js" title="Next.js" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/html5.svg" alt="HTML" title="HTML" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/css3.svg" alt="CSS" title="CSS" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/jquery.svg" alt="jQuery" title="jQuery" width="36" height="36" />&nbsp;
+</p>
 
-### Tecnologias e ferramentas
+<p><strong>Backend e dados</strong></p>
+<p>
+  <img src="./assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/nestjs.svg" alt="NestJS" title="NestJS" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/laravel.svg" alt="Laravel" title="Laravel" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/mysql.svg" alt="MySQL" title="MySQL" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/oracle.svg" alt="Oracle" title="Oracle" width="36" height="36" />&nbsp;
+</p>
 
-| Área | Tecnologias |
-| --- | --- |
-| **Linguagens** | JavaScript · TypeScript · Python · Java · PHP |
-| **Frontend** | React · Next.js · HTML · CSS · Tailwind CSS · Bootstrap · jQuery |
-| **Backend** | Node.js · Express · NestJS · Laravel |
-| **Bancos de dados** | PostgreSQL · MySQL · Oracle · Prisma |
-| **Design e desenvolvimento** | Figma · Git · GitHub · Docker |
+<p><strong>Design e ferramentas</strong></p>
+<p>
+  <img src="./assets/icons/figma.svg" alt="Figma" title="Figma" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/git.svg" alt="Git" title="Git" width="36" height="36" />&nbsp;
+  <img src="./assets/icons/docker.svg" alt="Docker" title="Docker" width="36" height="36" />&nbsp;
+</p>
 
-### Projetos em destaque
+### Alguns projetos
 
-| Projeto | O que você encontra |
-| --- | --- |
-| [**Portfólio**](https://github.com/rafaelaboldt/portifolio) | React, escultura em Three.js, animações de rolagem e páginas de projetos. |
-| [**AtivAI**](https://github.com/rafaelaboldt/ativai) | Geração de atividades pedagógicas com IA e exportação em PDF. |
-| [**Nexolar**](https://github.com/rafaelaboldt/imobiliaria_nexolar) | Aplicação imobiliária full stack com catálogo, filtros e área administrativa. |
-| [**HardwareVision AI**](https://github.com/rafaelaboldt/HardwareVision-AI) | Classificação de componentes de hardware por imagem, com Node.js, Python e PyTorch. |
+[**AtivAI**](https://github.com/rafaelaboldt/ativai) · [**Nexolar**](https://github.com/rafaelaboldt/imobiliaria_nexolar) · [**HardwareVision AI**](https://github.com/rafaelaboldt/HardwareVision-AI)
 
-[Ver todos os repositórios →](https://github.com/rafaelaboldt?tab=repositories)
-
----
-
-**Vamos conversar?**
-
-[LinkedIn](https://www.linkedin.com/in/rafaela-boldt/) · [rafaelaboldt.dev@gmail.com](mailto:rafaelaboldt.dev@gmail.com)
+Mais interfaces, código e experimentos nos [meus repositórios](https://github.com/rafaelaboldt?tab=repositories).
