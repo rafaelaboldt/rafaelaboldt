@@ -1,27 +1,46 @@
-# 👩🏻‍💻 Rafaela Boldt  
-
-<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
-  <img alt="GitHub Stats" width="360" src="https://github-readme-stats.vercel.app/api?username=rafaelaboldt&show_icons=true&theme=dracula&include_all_commits=true&locale=pt-br">
-  <img alt="Top Langs" width="320" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelaboldt&theme=dracula&layout=compact&custom_title=Tecnologias&langs_count=9">
-</div>
-
-## 🚀 Tecnologias  
-
-<p align="start">
-  <img alt="JavaScript" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img alt="TypeScript" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img alt="Python" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img alt="PHP" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-  <img alt="Java" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img alt="HTML" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img alt="CSS" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img alt="React" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img alt="Bootstrap" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg">
-  <img alt="TailwindCSS" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg">
-  <img alt="jQuery" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original.svg">
-  <img alt="MySQL" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-  <img alt="Oracle" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg">
+<p align="center">
+  <img src="./assets/banner.svg" alt="Rafaela Boldt — Desenvolvimento frontend e design de interfaces" width="100%" />
 </p>
 
-## 📌 Contato  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaela-boldt)
+<p align="center">
+  <a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/"><strong>Conheça meu portfólio ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/rafaela-boldt/">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:rafaelaboldt.dev@gmail.com">E-mail</a>
+</p>
+
+### Sobre mim
+
+Sou desenvolvedora com foco em **frontend e design UI/UX**. Gosto de pensar no caminho de quem usa uma interface e transformar esse fluxo em uma aplicação funcional.
+
+Também desenvolvo APIs e trabalho com bancos de dados. Meus projetos passam por aplicações web, integração com inteligência artificial e estudos de qualidade de software.
+
+Sou técnica em Desenvolvimento de Sistemas pelo **IFSul – CaVG** e curso **Análise e Desenvolvimento de Sistemas na UniSenac**, em Pelotas, RS.
+
+### Tecnologias e ferramentas
+
+| Área | Tecnologias |
+| --- | --- |
+| **Linguagens** | JavaScript · TypeScript · Python · Java · PHP |
+| **Frontend** | React · Next.js · HTML · CSS · Tailwind CSS · Bootstrap · jQuery |
+| **Backend** | Node.js · Express · NestJS · Laravel |
+| **Bancos de dados** | PostgreSQL · MySQL · Oracle · Prisma |
+| **Design e desenvolvimento** | Figma · Git · GitHub · Docker |
+
+### Projetos em destaque
+
+| Projeto | O que você encontra |
+| --- | --- |
+| [**Portfólio**](https://github.com/rafaelaboldt/portifolio) | React, escultura em Three.js, animações de rolagem e páginas de projetos. |
+| [**AtivAI**](https://github.com/rafaelaboldt/ativai) | Geração de atividades pedagógicas com IA e exportação em PDF. |
+| [**Nexolar**](https://github.com/rafaelaboldt/imobiliaria_nexolar) | Aplicação imobiliária full stack com catálogo, filtros e área administrativa. |
+| [**HardwareVision AI**](https://github.com/rafaelaboldt/HardwareVision-AI) | Classificação de componentes de hardware por imagem, com Node.js, Python e PyTorch. |
+
+[Ver todos os repositórios →](https://github.com/rafaelaboldt?tab=repositories)
+
+---
+
+**Vamos conversar?**
+
+[LinkedIn](https://www.linkedin.com/in/rafaela-boldt/) · [rafaelaboldt.dev@gmail.com](mailto:rafaelaboldt.dev@gmail.com)
