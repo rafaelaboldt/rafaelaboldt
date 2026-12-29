@@ -51,8 +51,8 @@
 <p><a href="https://github.com/rafaelaboldt/ativai">Ver código →</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/rafaelaboldt/imobiliaria_nexolar"><img src="./assets/nexolar.svg" width="100%" alt="Capa ilustrada do Nexolar, projeto de imobiliária digital."/></a>
-<h3><a href="https://github.com/rafaelaboldt/imobiliaria_nexolar">Nexolar</a></h3>
+<a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/?projeto=nexolar"><img src="./assets/nexolar.jpg" width="100%" alt="Tela inicial da imobiliária digital Nexolar."/></a>
+<h3><a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/?projeto=nexolar">Nexolar</a></h3>
 <p>Imobiliária digital com catálogo, filtros de busca e área administrativa.</p>
 <sub>React · TypeScript · Node.js · PostgreSQL</sub>
 <p><a href="https://github.com/rafaelaboldt/imobiliaria_nexolar">Ver código →</a></p>
