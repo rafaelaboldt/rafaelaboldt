@@ -1,63 +1,68 @@
 <p align="center">
-  <a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/">
-    <img src="./assets/hero.png" alt="Rafaela Boldt — meu portfólio" width="100%" />
-  </a>
+  <a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/"><img src="./assets/hero.png" width="100%" alt="Rafaela Boldt · Frontend, UI/UX e Backend. Técnica em Desenvolvimento de Sistemas e graduanda em ADS. Transformando ideias em interfaces e aplicações web."/></a>
 </p>
 
 <p align="center">
-  <strong>Frontend · UI/UX · Backend</strong><br />
-  Técnica em Desenvolvimento de Sistemas e graduanda em ADS.<br />
-  Transformando ideias em interfaces e aplicações web.
+  <a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/"><img src="./assets/portfolio.svg" height="46" alt="Abrir portfólio"/></a>
+  <a href="https://www.linkedin.com/in/rafaela-boldt/"><img src="./assets/linkedin.svg" height="46" alt="LinkedIn"/></a>
+  <a href="https://github.com/rafaelaboldt"><img src="./assets/github.svg" height="46" alt="GitHub"/></a>
+  <a href="mailto:rafaelaboldt.dev@gmail.com"><img src="./assets/email.svg" height="46" alt="E-mail"/></a>
 </p>
 
-<p align="center">
-  <a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/"><img src="./assets/portfolio.svg" alt="Abrir portfólio" height="38" /></a>
-  <a href="https://www.linkedin.com/in/rafaela-boldt/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="38" /></a>
-  <a href="https://github.com/rafaelaboldt"><img src="./assets/github.svg" alt="GitHub" height="38" /></a>
-  <a href="mailto:rafaelaboldt.dev@gmail.com"><img src="./assets/email.svg" alt="E-mail" height="38" /></a>
-</p>
+### Tecnologias e ferramentas
 
-### Tecnologias
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="center">
+<h4>Linguagens</h4>
+<p><img src="./assets/icons/javascript.svg" title="JavaScript" alt="JavaScript" width="36" height="36" /> <img src="./assets/icons/typescript.svg" title="TypeScript" alt="TypeScript" width="36" height="36" /> <img src="./assets/icons/python.svg" title="Python" alt="Python" width="36" height="36" /> <img src="./assets/icons/java.svg" title="Java" alt="Java" width="36" height="36" /> <img src="./assets/icons/php.svg" title="PHP" alt="PHP" width="36" height="36" /></p>
+<sub>JavaScript · TypeScript · Python · Java · PHP</sub>
+<br/><br/>
+</td>
+<td width="50%" valign="top" align="center">
+<h4>Frontend</h4>
+<p><img src="./assets/icons/react.svg" title="React" alt="React" width="36" height="36" /> <img src="./assets/icons/nextjs.svg" title="Next.js" alt="Next.js" width="36" height="36" /> <img src="./assets/icons/html5.svg" title="HTML" alt="HTML" width="36" height="36" /> <img src="./assets/icons/css3.svg" title="CSS" alt="CSS" width="36" height="36" /> <img src="./assets/icons/tailwindcss.svg" title="Tailwind CSS" alt="Tailwind CSS" width="36" height="36" /> <img src="./assets/icons/bootstrap.svg" title="Bootstrap" alt="Bootstrap" width="36" height="36" /> <img src="./assets/icons/jquery.svg" title="jQuery" alt="jQuery" width="36" height="36" /></p>
+<sub>React · Next.js · HTML · CSS · Tailwind CSS · Bootstrap · jQuery</sub>
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<h4>Backend e dados</h4>
+<p><img src="./assets/icons/nodejs.svg" title="Node.js" alt="Node.js" width="36" height="36" /> <img src="./assets/icons/nestjs.svg" title="NestJS" alt="NestJS" width="36" height="36" /> <img src="./assets/icons/laravel.svg" title="Laravel" alt="Laravel" width="36" height="36" /> <img src="./assets/icons/postgresql.svg" title="PostgreSQL" alt="PostgreSQL" width="36" height="36" /> <img src="./assets/icons/mysql.svg" title="MySQL" alt="MySQL" width="36" height="36" /> <img src="./assets/icons/oracle.svg" title="Oracle" alt="Oracle" width="36" height="36" /></p>
+<sub>Node.js · NestJS · Laravel · PostgreSQL · MySQL · Oracle</sub>
+<br/><br/>
+</td>
+<td width="50%" valign="top" align="center">
+<h4>Design e ferramentas</h4>
+<p><img src="./assets/icons/figma.svg" title="Figma" alt="Figma" width="36" height="36" /> <img src="./assets/icons/git.svg" title="Git" alt="Git" width="36" height="36" /> <img src="./assets/icons/docker.svg" title="Docker" alt="Docker" width="36" height="36" /></p>
+<sub>Figma · Git · Docker</sub>
+<br/><br/>
+</td>
+</tr>
+</table>
 
-<p><strong>Linguagens</strong></p>
-<p>
-  <img src="./assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/python.svg" alt="Python" title="Python" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/java.svg" alt="Java" title="Java" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/php.svg" alt="PHP" title="PHP" width="36" height="36" />&nbsp;
-</p>
+### Projetos em destaque
 
-<p><strong>Frontend</strong></p>
-<p>
-  <img src="./assets/icons/react.svg" alt="React" title="React" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/nextjs.svg" alt="Next.js" title="Next.js" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/html5.svg" alt="HTML" title="HTML" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/css3.svg" alt="CSS" title="CSS" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/jquery.svg" alt="jQuery" title="jQuery" width="36" height="36" />&nbsp;
-</p>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/?projeto=ativai"><img src="./assets/ativai.jpg" width="100%" alt="Interface do AtivAI, com formulário de planejamento e prévia da atividade."/></a>
+<h3><a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/?projeto=ativai">AtivAI ↗</a></h3>
+<p>Atividades pedagógicas com IA, da escolha do conteúdo ao PDF.</p>
+<sub>JavaScript · Express · OpenRouter · Puppeteer</sub>
+<p><a href="https://github.com/rafaelaboldt/ativai">Ver código →</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/?projeto=hardwarevision"><img src="./assets/hardwarevision.jpg" width="100%" alt="Interface de envio de imagem do HardwareVision AI."/></a>
+<h3><a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/?projeto=hardwarevision">HardwareVision AI ↗</a></h3>
+<p>Reconhecimento de componentes de hardware a partir de uma foto.</p>
+<sub>Node.js · Python · PyTorch</sub>
+<p><a href="https://github.com/rafaelaboldt/HardwareVision-AI">Ver código →</a></p>
+</td>
+</tr>
+</table>
 
-<p><strong>Backend e dados</strong></p>
-<p>
-  <img src="./assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/nestjs.svg" alt="NestJS" title="NestJS" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/laravel.svg" alt="Laravel" title="Laravel" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/mysql.svg" alt="MySQL" title="MySQL" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/oracle.svg" alt="Oracle" title="Oracle" width="36" height="36" />&nbsp;
-</p>
+**Também no meu GitHub** · [Nexolar](https://github.com/rafaelaboldt/imobiliaria_nexolar) · [Interfaces web](https://github.com/rafaelaboldt/projetos-front-end)
 
-<p><strong>Design e ferramentas</strong></p>
-<p>
-  <img src="./assets/icons/figma.svg" alt="Figma" title="Figma" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/git.svg" alt="Git" title="Git" width="36" height="36" />&nbsp;
-  <img src="./assets/icons/docker.svg" alt="Docker" title="Docker" width="36" height="36" />&nbsp;
-</p>
-
-### Alguns projetos
-
-[**AtivAI**](https://github.com/rafaelaboldt/ativai) · [**Nexolar**](https://github.com/rafaelaboldt/imobiliaria_nexolar) · [**HardwareVision AI**](https://github.com/rafaelaboldt/HardwareVision-AI)
-
-Mais interfaces, código e experimentos nos [meus repositórios](https://github.com/rafaelaboldt?tab=repositories).
+<p align="center"><a href="https://rafaela-boldt-portfolio.rrafaboldt.workers.dev/"><strong>Mais projetos, interfaces e detalhes no meu portfólio ↗</strong></a></p>
